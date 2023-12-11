@@ -17,5 +17,5 @@ Use at your own risk!
 To flash your device you will need the following:
 - Amlogic USB Burning Tool 2.1.7.0
 - The ROM specific for your device (always use latest available since old may have some bugs)
-- Choose the MITM you will use and grab the files needed for it, on their proper servers.
-- 
+
+Once you have all those in possession, it's time to flash your device! 
