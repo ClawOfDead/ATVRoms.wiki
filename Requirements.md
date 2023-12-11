@@ -1,1 +1,10 @@
-To flash your ATV, you will need to meet the requirements below.
+To flash your ATV, you will need to meet the requirements below:
+
+1. Know your exact model of device:
+
+There is actually a list of supported devices:
+- A95XF1 (S905W) 1GB & 2GB RAM
+- X96 mini (S905W) 1GB & 2GB RAM
+- TX9S (S912) 2GB RAM
+
+:warning: Others devices than those are not supported by those ROMS. By flashing your device with those ROMS, you accept the fact that it may not work every time and I don't take the responsibility if your devices are bricked because of it. So you're on your own. :warning:
