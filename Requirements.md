@@ -7,7 +7,7 @@ There is actually a list of supported devices:
 - X96 mini (S905W) 1GB & 2GB RAM
 - TX9S (S912) 2GB RAM
 
-Those are the exact models for which the roms where build.
+Those are the exact models for which the roms were built.
 
 > :warning: Others devices than those are not supported by those ROMS.
 By flashing your device with those ROMS, you accept the fact that it may not work every time and I don't take the responsibility if your devices are bricked because of it. 
