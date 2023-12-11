@@ -1,6 +1,6 @@
 To flash your ATV, you will need to meet the requirements below:
 
-### Device supported
+### Devices supported
 
 There is actually a list of supported devices:
 - A95XF1 (S905W) 1GB & 2GB RAM
